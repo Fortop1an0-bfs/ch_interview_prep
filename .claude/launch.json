@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "webapp",
+      "runtimeExecutable": "py",
+      "runtimeArgs": ["-m", "http.server", "5501", "--directory", "webapp"],
+      "port": 5501
+    }
+  ]
+}
